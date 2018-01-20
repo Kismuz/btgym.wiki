@@ -39,6 +39,8 @@ sampling method).\
 Same is true for designing live feeds, though later obviously should be
 subclass if SequentialDataIterator.
 
+**Related**: #31, #25, #8, #32  
+
 **Todo**: develop hierarchy of input methods and parsing templates; clear
 guidelines for implementing own input pipeline;
 
