@@ -9,6 +9,6 @@
 
 #### - [RL algorithms](https://github.com/Kismuz/btgym/wiki/ALGORITHMS-DEVELOPMENT)
 
-#### 3. Refer to [RL papers and resources](https://github.com/Kismuz/btgym/wiki/WATCH-&-READ-shortlist) list if needed.
+#### 3. Refer to [RL papers and resources](https://github.com/Kismuz/btgym/wiki/WATCH-&-READ-shortlist) if needed.
 
 
