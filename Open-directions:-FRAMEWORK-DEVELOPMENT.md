@@ -1,6 +1,6 @@
 ## General BTgym framework development 
 *****
-##### Questions related to btgym framework development itself: features, issues and open development directions.
+##### Questions related to btgym framework itself: features, issues and open development directions.
 *****
 ### Data input pipe:
 
