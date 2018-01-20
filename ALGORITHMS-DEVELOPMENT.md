@@ -1,4 +1,4 @@
-*****
+
 ##### Questions related to development of RL algorithms intended to solve btgym tasks.
 *****
 
