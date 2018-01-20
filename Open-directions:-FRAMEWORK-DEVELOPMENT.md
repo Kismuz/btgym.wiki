@@ -39,7 +39,10 @@ sampling method).\
 Same is true for designing live feeds, though later obviously should be
 subclass if SequentialDataIterator.
 
-**Related**: #31, #25, #8, #32  
+**Related**: [#31](https://github.com/Kismuz/btgym/issues/31), 
+[#25](https://github.com/Kismuz/btgym/issues/25), 
+[#8](https://github.com/Kismuz/btgym/issues/8), 
+[#32](https://github.com/Kismuz/btgym/issues/32)  
 
 **Todo**: develop hierarchy of input methods and parsing templates; clear
 guidelines for implementing own input pipeline;
@@ -52,5 +55,7 @@ guidelines for implementing own input pipeline;
 
 **Comment**: main known issue is due to fact backtrader-based rendering
 implementation is somewhat hacky due to matplotlib memory leak issues
+
+**Related**: [#17](https://github.com/Kismuz/btgym/issues/17)
 
 **Todo**: override base backtrader render module.
