@@ -1,5 +1,4 @@
 
-*****
 ##### Questions related to btgym framework itself: features, issues and open development directions.
 *****
 
