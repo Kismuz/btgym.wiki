@@ -5,9 +5,9 @@
 
 #### 2. Review open project directions to develop and contribute:
 
-#### - [BTGym framework](https://github.com/Kismuz/btgym/wiki/FRAMEWORK-DEVELOPMENT)
+#### - [BTGym framework development page](https://github.com/Kismuz/btgym/wiki/FRAMEWORK-DEVELOPMENT)
 
-#### - [RL algorithms](https://github.com/Kismuz/btgym/wiki/ALGORITHMS-DEVELOPMENT)
+#### - [RL algorithms development page](https://github.com/Kismuz/btgym/wiki/ALGORITHMS-DEVELOPMENT)
 
 #### 3. Refer to [RL papers and resources](https://github.com/Kismuz/btgym/wiki/WATCH-&-READ-shortlist) if needed.
 
