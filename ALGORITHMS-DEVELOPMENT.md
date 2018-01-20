@@ -139,7 +139,7 @@ Etc.
 **Links**:
 
 [Asynchronous Methods for Deep Reinforcement
-Learning](https://arxiv.org/abs/1602.01783) - modern classics on
+Learning](https://arxiv.org/abs/1602.01783) - modern classics from
 DeepMind
 
 [Reinforcement Learning with Unsupervised Auxiliary
