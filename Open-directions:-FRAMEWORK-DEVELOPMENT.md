@@ -2,6 +2,7 @@
 *****
 ##### Questions related to btgym framework itself: features, issues and open development directions.
 *****
+
 ### Data input pipe:
 
 **Issue 1: No input ecosystem is developed**, only CSV files input is
@@ -40,6 +41,8 @@ subclass if SequentialDataIterator.
 
 **Todo**: develop hierarchy of input methods and parsing templates; clear
 guidelines for implementing own input pipeline;
+
+*****
 
 ### Platform compatibility:
 
