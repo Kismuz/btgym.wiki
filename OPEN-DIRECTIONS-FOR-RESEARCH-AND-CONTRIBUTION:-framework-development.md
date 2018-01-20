@@ -39,7 +39,7 @@ subclass if SequentialDataIterator.
 **Todo**: develop hierarchy of input methods and parsing templates; clear
 guidelines for implementing own input pipeline;
 
-## Platform compatibility:
+### Platform compatibility:
 
 **Issue**: btgym doesn't seems to work under Windows.
 
