@@ -1,12 +1,14 @@
 ## General BTgym framework development 
-------------------------------------
+*****
+##### Questions related to btgym framework development itself: features, issues and open development directions.
+*****
 ### Data input pipe:
 
-**Issue**: no input ecosystem is developed: only CSV files input is
+**Issue 1: No input ecosystem is developed**, only CSV files input is
 supported, parsing options are is somewhat obscure; no predefined
 templates except for initially built-in 1 min Forex; no live data input;
 
-**Comments**: There exists generic data iterator
+**Comment**: There exists generic data iterator
 class **BTGymBaseData** providing core functionality for:
 
 1.  loading data from sources (**read\_csv()**)
@@ -41,7 +43,7 @@ guidelines for implementing own input pipeline;
 
 ### Platform compatibility:
 
-**Issue**: btgym doesn't seems to work under Windows.
+**Issue 1: btgym doesn't seems to fully work under Windows.**
 
 **Comment**: main known issue is due to fact backtrader-based rendering
 implementation is somewhat hacky due to matplotlib memory leak issues
