@@ -1,5 +1,7 @@
 
-#### 1. Be sure to check [BTGym API Documentation](https://kismuz.github.io/btgym/)
+#### Welcome to BTGym Wiki!
+
+#### 1. Be sure to read [BTGym API Documentation](https://kismuz.github.io/btgym/)
 
 #### 2. Review open project directions to develop and contribute:
 
