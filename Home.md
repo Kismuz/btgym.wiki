@@ -6,7 +6,7 @@
 
 ******
 
-#### Open project questions and directions:
+#### Open directions to develop and contribute:
 
 #### [BTGym framework](https://github.com/Kismuz/btgym/wiki/Open-directions:-FRAMEWORK-DEVELOPMENT)
 
