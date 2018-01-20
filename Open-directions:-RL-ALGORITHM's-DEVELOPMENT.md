@@ -1,39 +1,35 @@
+*****
 ##### Questions related to development of RL algorithms intended to solve btgym tasks.
-
-## General research ideas
-
+*****
 
 **Note**: imitation, guided and meta- learning are active-research areas
 aimed to find well-generalizable and robust to task shifts policies;
 there is a fusion of model-free and model-based rl methods,
-representation techniques and implementation options; research topics
+representation techniques and implementation options; research topics 
 outlined here may be closely interrelated.
+*****
 
 ### State feature search:
 
 **Idea**: Learn state space embedding with relevant features:
 
-\- beta-VAE autoencoder -- learning disentangled generative factors
+- beta-VAE autoencoder -- learning disentangled generative factors
 (DARLA).
 
-\- structuring convolution encoder to promote relevant features
+- structuring convolution encoder to promote relevant features
 
-**Pros**:
-
-can learn efficient general state representations → find generalizable
+**Pros**: can learn efficient general state representations → find generalizable
 policies
 
-**Cons**:
-
-can learn irrelevant features; usually trained wit sq. error, but our
+**Cons**: can learn irrelevant features; usually trained wit sq. error, but our
 specific is finding local price minima and maxima (+something else?);
 
 **Maybe**:
 
-\- construct additional domain-specific terms to encoder train loss to
+- construct additional domain-specific terms to encoder train loss to
 promote relevant features;
 
-\- construct convolution encoder such as learnt features represent local
+- construct convolution encoder such as learnt features represent local
 price min/max;
 
 **Links**:
@@ -51,20 +47,23 @@ Bottleneck](https://arxiv.org/pdf/1612.00410.pdf) paper;
 Learning](https://arxiv.org/abs/1509.06113)
 
 [Chelsea Finn CS294-112 lecture
-video](https://youtu.be/vRkIwM4GktE?list=PLkFD6_40KJIznC9CDbVTjAF2oyt8_VAe3)
-- excellent topic intro
+video](https://youtu.be/vRkIwM4GktE?list=PLkFD6_40KJIznC9CDbVTjAF2oyt8_VAe3) - excellent topic intro
 
 **Aux**: make learnt features visualization applet, add to tensorboard
 images: \[[simple solution from keras
 blog](https://blog.keras.io/how-convolutional-neural-networks-see-the-world.html)\]
 
-Reward shaping search:
+*****
 
-Links:
+### Reward shaping search:
+
+**Links** :
 
 CS 294-112 spring'17 Lecture 6
 [slides](http://rll.berkeley.edu/deeprlcoursesp17/docs/lec6.pdf) and
 [video](https://www.youtube.com/watch?v=Fauwwkiy-bo&index=16&list=PLkFD6_40KJIwTmSbCv9OVJB3YaO4sFwkX)
+
+*****
 
 ### Meta-learning:
 
@@ -109,9 +108,9 @@ target (\~trial test) data;
 **Pros**: speed-up learning process, cut off irrelevant policy space
 regions
 
-**Cons**: need time to fit local models; Unclear: is it better or not to
+**Cons**: need computation time to fit local models; Unclear: is it better or not to
 use direct actions imitation loss vs just testing model on target data
-(like in original MAML formulation)
+(like in original MAML formulation); local model parameterizing choice?
 
 **Links**:
 
@@ -121,6 +120,8 @@ Demonstrations](https://arxiv.org/abs/1709.10089)
 [End-to-End Training of Deep Visuomotor
 Policies](https://arxiv.org/pdf/1504.00702.pdf) -- links to optimal
 control theory, notation shortlist
+
+*****
 
 ### Agent architecture search:
 
