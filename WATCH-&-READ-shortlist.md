@@ -1,5 +1,4 @@
-##### Essentials
-*****
+##### Essentials:
 
 1. RL Course by David Silver,
 [slides](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html) and
@@ -12,7 +11,7 @@ literature links:
 
 *****
 
-For extensive resources lists follow those excellent collections:
+##### For extensive resources lists follow those excellent collections:
 
 https://github.com/muupan/deep-reinforcement-learning-papers
 
