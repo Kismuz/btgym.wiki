@@ -9,6 +9,13 @@ literature links:
 [S](http://rll.berkeley.edu/deeprlcoursesp17/)[pring'17](http://rll.berkeley.edu/deeprlcoursesp17/),
 [Fall'17](http://rll.berkeley.edu/deeprlcourse/)
 
+3. Excellent lecture by prof. Sutton on TD-learning:
+<a href='http://videolectures.net/deeplearning2017_sutton_td_learning/'>
+  <img src='http://videolectures.net/deeplearning2017_sutton_td_learning/thumb.jpg' border=0/>
+  <br/>TD Learning</a><br/>
+Richard S. Sutton
+
+
 *****
 
 ##### For extensive resources lists follow those excellent collections:
