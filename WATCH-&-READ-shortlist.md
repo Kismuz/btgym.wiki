@@ -1,5 +1,5 @@
 ##### Essentials:
-0. RL Bible, latest edition, pdf:
+###### 0. RL Bible, latest edition, pdf:
 [`Reinforcement Learning: An Introduction` by Richard S. Sutton and Andrew G. Barto](https://drive.google.com/file/d/1opPSz5AZ_kVa1uWOdOiveNiBFiEOHjkG/view)
 
 1. RL Course by David Silver,
