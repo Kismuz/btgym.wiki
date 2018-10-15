@@ -1,4 +1,6 @@
 ##### Essentials:
+0. RL Bible, latest edition:
+[`Reinforcement Learning: An Introduction` by Richard S. Sutton and Andrew G. Barto](https://drive.google.com/file/d/1opPSz5AZ_kVa1uWOdOiveNiBFiEOHjkG/view)
 
 1. RL Course by David Silver,
 [slides](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html) and
