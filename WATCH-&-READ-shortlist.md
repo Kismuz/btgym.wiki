@@ -17,6 +17,7 @@ literature links:
   <br/>TD Learning</a><br/>
 Richard S. Sutton
 
+4. Practical Deep RL course by YandexDataShchool: [github_repository](https://github.com/yandexdataschool/Practical_RL)
 
 *****
 
