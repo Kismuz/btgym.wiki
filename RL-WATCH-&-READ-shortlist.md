@@ -21,7 +21,7 @@ Richard S. Sutton
 
 *****
 
-##### For extensive resources lists follow those excellent collections:
+##### #### For extensive resources lists follow these extensive collections::
 
 https://github.com/muupan/deep-reinforcement-learning-papers
 
