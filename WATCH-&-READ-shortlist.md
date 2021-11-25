@@ -8,8 +8,7 @@
 
 ##### 2. Berkeley Deep RL course CS 294-112, 
 lecture slides, videos and literature links:
-[S](http://rll.berkeley.edu/deeprlcoursesp17/)[pring'17](http://rll.berkeley.edu/deeprlcoursesp17/),
-[Fall'17](http://rll.berkeley.edu/deeprlcourse/)
+[Current Year](http://rail.eecs.berkeley.edu/deeprlcourse-fa18/)
 
 ##### 3. Excellent lecture by prof. Sutton on TD-learning:
 <a href='http://videolectures.net/deeplearning2017_sutton_td_learning/'>
